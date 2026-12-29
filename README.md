@@ -48,3 +48,9 @@ A correspondência de cada sprite com o SWF original está documentada em `asset
 ## Fundo do cenário (versão 0.6)
 
 O cenário utiliza uma única paisagem de amanhecer em `assets/backgrounds/amanhecer.webp`, redimensionada para a área do jogo (1140 × 720). O fundo é renderizado antes da casa, dos animais e dos canteiros, sem alterar plantio, coleta ou salvamento. A futura alternância entre manhã, tarde e noite por tempo **do jogo** ainda não foi implementada.
+
+## Casa da fazenda (versão 0.7)
+
+A casa da sede foi redesenhada com paredes claras, telhado de cerâmica e varanda, com iluminação de amanhecer coerente com o fundo. O recurso independente (com transparência) está em `assets/decor/casa_sede_fazenda.webp`.
+
+A cena usa **grade lógica de 8 colunas × 6 linhas**, numeradas da esquerda para a direita e de cima para baixo. A casa está contida nas células **4-2, 4-3, 5-2 e 5-3**. A referência antiga da casa foi retirada da renderização, mas seu PNG original permanece no repositório para reversão. Os sistemas de produção, terreno e salvamento não foram alterados.
