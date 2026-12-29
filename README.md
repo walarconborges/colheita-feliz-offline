@@ -39,4 +39,8 @@ Versão inicial publicada: **0.3**. Os gráficos agora ficam em arquivos separad
 
 Abra **Animais** para comprar galinhas, patos, ovelhas e porcos. Os animais começam a produzir após a compra; os tempos respeitam a velocidade selecionada em **Opções**. Quando a produção estiver pronta, use **Coletar** na janela dos animais ou clique diretamente no animal dentro do cercado. Os produtos vão para o estoque do criatório e também aparecem no **Celeiro**, onde podem ser vendidos. Vaca, coelho e galo permanecem decorativos nesta versão.
 
-As miniaturas dos animais foram mantidas provisoriamente, com escala limitada para evitar distorção. A conversão e integração dos sprites animados originais ainda estão pendentes.
+## Gráficos dos animais (versão 0.5)
+
+Foram integrados dez sprites de animais extraídos dos SWF do QFarm. Os arquivos otimizados em WebP ficam em `assets/animals/qfarm/` e são carregados no cenário e na janela de animais. As imagens PNG anteriores foram preservadas para permitir comparação e reversão.
+
+A correspondência de cada sprite com o SWF original está documentada em `assets/animals/qfarm/README.md`. Nesta etapa usamos imagens estáticas completas; a reprodução das animações originais, preservando as sequências de quadros, continua pendente. Os sistemas de plantio, produção, coleta e salvamento não foram alterados.
