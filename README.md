@@ -54,3 +54,9 @@ O cenário utiliza uma única paisagem de amanhecer em `assets/backgrounds/amanh
 A casa da sede foi redesenhada com paredes claras, telhado de cerâmica e varanda, com iluminação de amanhecer coerente com o fundo. O recurso independente (com transparência) está em `assets/decor/casa_sede_fazenda.webp`.
 
 A cena usa **grade lógica de 8 colunas × 6 linhas**, numeradas da esquerda para a direita e de cima para baixo. A casa está contida nas células **4-2, 4-3, 5-2 e 5-3**. A referência antiga da casa foi retirada da renderização, mas seu PNG original permanece no repositório para reversão. Os sistemas de produção, terreno e salvamento não foram alterados.
+
+## Fachada da sede (versão 0.8)
+
+A fachada da casa foi redesenhada com telhado de cerâmica e beiral ampliado, duas janelas arqueadas com venezianas e porta de madeira sob arco. O carro e os anexos laterais foram retirados. O novo recurso com transparência está em `assets/decor/casa_sede_beiral_ampliado.webp`, separado do fundo de amanhecer.
+
+A casa permanece centrada nas colunas 4–5 e linhas 2–3 da grade lógica de 8×6, com sua base alinhada ao solo. O sprite anterior continua no histórico para eventual reversão. As regras de plantio, criação, coleta e salvamento não foram alteradas.
