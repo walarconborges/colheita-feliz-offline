@@ -68,3 +68,7 @@ A casa foi reduzida a **50% da largura e altura que tinha na versão 0.8**, mant
 ## Canteiros em perspectiva (versão 1.0)
 
 O terreno cultivável foi reprojetado em um quadrilátero inclinado, mais estreito ao fundo e mais largo no primeiro plano, conforme a referência visual. Foram preservadas as 30 células (6 × 5), o plantio, a irrigação, as pragas, a colheita e a expansão. As texturas existentes são mapeadas por triângulos para acompanhar o novo ângulo, e as áreas de clique usam exatamente os mesmos polígonos projetados. As plantas permanecem verticais, com escala conforme a profundidade. O fundo, a casa e o cercado não foram modificados.
+
+## Perspectiva de ponto de fuga (versão 1.1)
+
+Correção da geometria anterior: as duas laterais longitudinais dos 30 canteiros agora convergem para um único ponto de fuga alinhado ao centro da casa (x=570, y=260 na área de 1140×720). A borda distante ficou estreita e a próxima, larga; as faixas transversais ficaram quase horizontais, com tamanhos crescentes em direção ao observador. O centro, os contornos de clique, a textura e a escala das plantas usam uma única projeção, sem alterar o número nem os estados dos canteiros, a produção, os animais, a casa ou o fundo. Ajustes adicionais de proporção poderão ser feitos após observar a nova renderização.
