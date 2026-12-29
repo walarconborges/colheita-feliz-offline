@@ -64,3 +64,7 @@ A casa permanece centrada nas colunas 4–5 e linhas 2–3 da grade lógica de 8
 ## Ajuste de perspectiva da casa (versão 0.9)
 
 A casa foi reduzida a **50% da largura e altura que tinha na versão 0.8**, mantendo a proporção original. Está agora **centralizada horizontalmente** diante do sol, mais próxima do horizonte, dentro da região central da grade 8×6 (colunas 4–5, linhas 2–3). O fundo e as mecânicas do jogo não foram alterados.
+
+## Canteiros em perspectiva (versão 1.0)
+
+O terreno cultivável foi reprojetado em um quadrilátero inclinado, mais estreito ao fundo e mais largo no primeiro plano, conforme a referência visual. Foram preservadas as 30 células (6 × 5), o plantio, a irrigação, as pragas, a colheita e a expansão. As texturas existentes são mapeadas por triângulos para acompanhar o novo ângulo, e as áreas de clique usam exatamente os mesmos polígonos projetados. As plantas permanecem verticais, com escala conforme a profundidade. O fundo, a casa e o cercado não foram modificados.
