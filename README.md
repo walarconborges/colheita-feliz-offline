@@ -44,3 +44,7 @@ Abra **Animais** para comprar galinhas, patos, ovelhas e porcos. Os animais come
 Foram integrados dez sprites de animais extraídos dos SWF do QFarm. Os arquivos otimizados em WebP ficam em `assets/animals/qfarm/` e são carregados no cenário e na janela de animais. As imagens PNG anteriores foram preservadas para permitir comparação e reversão.
 
 A correspondência de cada sprite com o SWF original está documentada em `assets/animals/qfarm/README.md`. Nesta etapa usamos imagens estáticas completas; a reprodução das animações originais, preservando as sequências de quadros, continua pendente. Os sistemas de plantio, produção, coleta e salvamento não foram alterados.
+
+## Fundo do cenário (versão 0.6)
+
+O cenário utiliza uma única paisagem de amanhecer em `assets/backgrounds/amanhecer.webp`, redimensionada para a área do jogo (1140 × 720). O fundo é renderizado antes da casa, dos animais e dos canteiros, sem alterar plantio, coleta ou salvamento. A futura alternância entre manhã, tarde e noite por tempo **do jogo** ainda não foi implementada.
