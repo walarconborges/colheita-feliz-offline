@@ -60,3 +60,7 @@ A cena usa **grade lógica de 8 colunas × 6 linhas**, numeradas da esquerda par
 A fachada da casa foi redesenhada com telhado de cerâmica e beiral ampliado, duas janelas arqueadas com venezianas e porta de madeira sob arco. O carro e os anexos laterais foram retirados. O novo recurso com transparência está em `assets/decor/casa_sede_beiral_ampliado.webp`, separado do fundo de amanhecer.
 
 A casa permanece centrada nas colunas 4–5 e linhas 2–3 da grade lógica de 8×6, com sua base alinhada ao solo. O sprite anterior continua no histórico para eventual reversão. As regras de plantio, criação, coleta e salvamento não foram alteradas.
+
+## Ajuste de perspectiva da casa (versão 0.9)
+
+A casa foi reduzida a **50% da largura e altura que tinha na versão 0.8**, mantendo a proporção original. Está agora **centralizada horizontalmente** diante do sol, mais próxima do horizonte, dentro da região central da grade 8×6 (colunas 4–5, linhas 2–3). O fundo e as mecânicas do jogo não foram alterados.
