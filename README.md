@@ -80,3 +80,7 @@ A área de cultivo segue agora aproximadamente o contorno vermelho enviado pelo 
 ## Profundidade do campo (versão 1.3)
 
 O cultivo foi reposicionado em uma projeção de solo: 30 canteiros com borda traseira próxima ao horizonte, lateral convergente e fileiras mais baixas ao fundo, progressivamente maiores na frente. Ponto de fuga aproximado (510, 300), extremidades frontais (65, 685) e (590, 676) no canvas de 1140×720. A área não desbloqueada agora usa ladrilhos de grama com transparência para integrar-se ao fundo. A detecção de clique e o desenho permanecem atrelados à mesma geometria; foram preservados os dados de plantio, expansão, colheita, animais e cenário.
+
+## Ajuste dos canteiros e expansão (versão 1.4)
+
+O campo de 30 lotes foi ampliado e reposicionado para ocupar a área aproximada marcada em vermelho: cantos (172,307), (429,319), (458,634) e (109,640), em coordenadas do canvas 1140×720. A perspectiva mantém a frente cerca de 36% mais larga que o fundo e aumenta suavemente a altura das fileiras próximas. As parcelas não compradas continuam mescladas ao gramado, mas agora apresentam contornos pontilhados permanentes; o símbolo + permanece visível nos lotes adjacentes já disponíveis para expansão. O campo permanece clicável conforme seus próprios polígonos, e a lógica de plantio, colheita, propriedade, dinheiro, animais e salvamento não foi alterada.
