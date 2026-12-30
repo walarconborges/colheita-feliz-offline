@@ -72,3 +72,7 @@ O terreno cultivável foi reprojetado em um quadrilátero inclinado, mais estrei
 ## Perspectiva de ponto de fuga (versão 1.1)
 
 Correção da geometria anterior: as duas laterais longitudinais dos 30 canteiros agora convergem para um único ponto de fuga alinhado ao centro da casa (x=570, y=260 na área de 1140×720). A borda distante ficou estreita e a próxima, larga; as faixas transversais ficaram quase horizontais, com tamanhos crescentes em direção ao observador. O centro, os contornos de clique, a textura e a escala das plantas usam uma única projeção, sem alterar o número nem os estados dos canteiros, a produção, os animais, a casa ou o fundo. Ajustes adicionais de proporção poderão ser feitos após observar a nova renderização.
+
+## Ajuste do desenho dos canteiros (versão 1.2)
+
+A área de cultivo segue agora aproximadamente o contorno vermelho enviado pelo jogador, com quatro cantos em coordenadas da tela de 1140×720: (57,244), (507,268), (502,642) e (60,690). A nova projeção abandona o afunilamento excessivo para a casa e mantém as 30 células em um quadrilátero de perspectiva suave, com compressão discreta das fileiras distantes. Mantivemos a geometria de cliques sincronizada com o desenho, bem como as texturas, o plantio, a rega, a colheita, a casa, os animais e o fundo de amanhecer.
