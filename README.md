@@ -76,3 +76,7 @@ Correção da geometria anterior: as duas laterais longitudinais dos 30 canteiro
 ## Ajuste do desenho dos canteiros (versão 1.2)
 
 A área de cultivo segue agora aproximadamente o contorno vermelho enviado pelo jogador, com quatro cantos em coordenadas da tela de 1140×720: (57,244), (507,268), (502,642) e (60,690). A nova projeção abandona o afunilamento excessivo para a casa e mantém as 30 células em um quadrilátero de perspectiva suave, com compressão discreta das fileiras distantes. Mantivemos a geometria de cliques sincronizada com o desenho, bem como as texturas, o plantio, a rega, a colheita, a casa, os animais e o fundo de amanhecer.
+
+## Profundidade do campo (versão 1.3)
+
+O cultivo foi reposicionado em uma projeção de solo: 30 canteiros com borda traseira próxima ao horizonte, lateral convergente e fileiras mais baixas ao fundo, progressivamente maiores na frente. Ponto de fuga aproximado (510, 300), extremidades frontais (65, 685) e (590, 676) no canvas de 1140×720. A área não desbloqueada agora usa ladrilhos de grama com transparência para integrar-se ao fundo. A detecção de clique e o desenho permanecem atrelados à mesma geometria; foram preservados os dados de plantio, expansão, colheita, animais e cenário.
